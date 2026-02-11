@@ -1,0 +1,457 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\source\\repos\\Demochka\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3954FE6C-262B-D963-4C91-A29184FC701D}|Demochka\\Demochka.csproj|c:\\users\\hp\\source\\repos\\demochka\\demochka\\usercontroltovar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3954FE6C-262B-D963-4C91-A29184FC701D}|Demochka\\Demochka.csproj|solutionrelative:demochka\\usercontroltovar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3954FE6C-262B-D963-4C91-A29184FC701D}|Demochka\\Demochka.csproj|c:\\users\\hp\\source\\repos\\demochka\\demochka\\usercontroltovar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3954FE6C-262B-D963-4C91-A29184FC701D}|Demochka\\Demochka.csproj|solutionrelative:demochka\\usercontroltovar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3954FE6C-262B-D963-4C91-A29184FC701D}|Demochka\\Demochka.csproj|c:\\users\\hp\\source\\repos\\demochka\\demochka\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3954FE6C-262B-D963-4C91-A29184FC701D}|Demochka\\Demochka.csproj|solutionrelative:demochka\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3954FE6C-262B-D963-4C91-A29184FC701D}|Demochka\\Demochka.csproj|C:\\Users\\HP\\source\\repos\\Demochka\\demochka\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3954FE6C-262B-D963-4C91-A29184FC701D}|Demochka\\Demochka.csproj|solutionrelative:demochka\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3954FE6C-262B-D963-4C91-A29184FC701D}|Demochka\\Demochka.csproj|c:\\users\\hp\\source\\repos\\demochka\\demochka\\tovar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3954FE6C-262B-D963-4C91-A29184FC701D}|Demochka\\Demochka.csproj|solutionrelative:demochka\\tovar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3954FE6C-262B-D963-4C91-A29184FC701D}|Demochka\\Demochka.csproj|c:\\users\\hp\\source\\repos\\demochka\\demochka\\usercontrolorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3954FE6C-262B-D963-4C91-A29184FC701D}|Demochka\\Demochka.csproj|solutionrelative:demochka\\usercontrolorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3954FE6C-262B-D963-4C91-A29184FC701D}|Demochka\\Demochka.csproj|c:\\users\\hp\\source\\repos\\demochka\\demochka\\tovar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3954FE6C-262B-D963-4C91-A29184FC701D}|Demochka\\Demochka.csproj|solutionrelative:demochka\\tovar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3954FE6C-262B-D963-4C91-A29184FC701D}|Demochka\\Demochka.csproj|C:\\Users\\HP\\source\\repos\\Demochka\\demochka\\usercontrolorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3954FE6C-262B-D963-4C91-A29184FC701D}|Demochka\\Demochka.csproj|solutionrelative:demochka\\usercontrolorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3954FE6C-262B-D963-4C91-A29184FC701D}|Demochka\\Demochka.csproj|c:\\users\\hp\\source\\repos\\demochka\\demochka\\addorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3954FE6C-262B-D963-4C91-A29184FC701D}|Demochka\\Demochka.csproj|solutionrelative:demochka\\addorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3954FE6C-262B-D963-4C91-A29184FC701D}|Demochka\\Demochka.csproj|c:\\users\\hp\\source\\repos\\demochka\\demochka\\usercontrolhistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3954FE6C-262B-D963-4C91-A29184FC701D}|Demochka\\Demochka.csproj|solutionrelative:demochka\\usercontrolhistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3954FE6C-262B-D963-4C91-A29184FC701D}|Demochka\\Demochka.csproj|c:\\users\\hp\\source\\repos\\demochka\\demochka\\form1.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{3954FE6C-262B-D963-4C91-A29184FC701D}|Demochka\\Demochka.csproj|solutionrelative:demochka\\form1.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3954FE6C-262B-D963-4C91-A29184FC701D}|Demochka\\Demochka.csproj|C:\\Users\\HP\\source\\repos\\Demochka\\demochka\\usercontrolhistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3954FE6C-262B-D963-4C91-A29184FC701D}|Demochka\\Demochka.csproj|solutionrelative:demochka\\usercontrolhistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3954FE6C-262B-D963-4C91-A29184FC701D}|Demochka\\Demochka.csproj|c:\\users\\hp\\source\\repos\\demochka\\demochka\\usercontrolhistory.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{3954FE6C-262B-D963-4C91-A29184FC701D}|Demochka\\Demochka.csproj|solutionrelative:demochka\\usercontrolhistory.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3954FE6C-262B-D963-4C91-A29184FC701D}|Demochka\\Demochka.csproj|c:\\users\\hp\\source\\repos\\demochka\\demochka\\usercontrolorder.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3954FE6C-262B-D963-4C91-A29184FC701D}|Demochka\\Demochka.csproj|solutionrelative:demochka\\usercontrolorder.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3954FE6C-262B-D963-4C91-A29184FC701D}|Demochka\\Demochka.csproj|c:\\users\\hp\\source\\repos\\demochka\\demochka\\formhistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3954FE6C-262B-D963-4C91-A29184FC701D}|Demochka\\Demochka.csproj|solutionrelative:demochka\\formhistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3954FE6C-262B-D963-4C91-A29184FC701D}|Demochka\\Demochka.csproj|c:\\users\\hp\\source\\repos\\demochka\\demochka\\formhistory.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3954FE6C-262B-D963-4C91-A29184FC701D}|Demochka\\Demochka.csproj|solutionrelative:demochka\\formhistory.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3954FE6C-262B-D963-4C91-A29184FC701D}|Demochka\\Demochka.csproj|C:\\Users\\HP\\source\\repos\\Demochka\\demochka\\formhistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3954FE6C-262B-D963-4C91-A29184FC701D}|Demochka\\Demochka.csproj|solutionrelative:demochka\\formhistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3954FE6C-262B-D963-4C91-A29184FC701D}|Demochka\\Demochka.csproj|c:\\users\\hp\\source\\repos\\demochka\\demochka\\mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3954FE6C-262B-D963-4C91-A29184FC701D}|Demochka\\Demochka.csproj|solutionrelative:demochka\\mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3954FE6C-262B-D963-4C91-A29184FC701D}|Demochka\\Demochka.csproj|c:\\users\\hp\\source\\repos\\demochka\\demochka\\formhistory.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{3954FE6C-262B-D963-4C91-A29184FC701D}|Demochka\\Demochka.csproj|solutionrelative:demochka\\formhistory.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3954FE6C-262B-D963-4C91-A29184FC701D}|Demochka\\Demochka.csproj|c:\\users\\hp\\source\\repos\\demochka\\demochka\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3954FE6C-262B-D963-4C91-A29184FC701D}|Demochka\\Demochka.csproj|solutionrelative:demochka\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3954FE6C-262B-D963-4C91-A29184FC701D}|Demochka\\Demochka.csproj|c:\\users\\hp\\source\\repos\\demochka\\demochka\\models\\history.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3954FE6C-262B-D963-4C91-A29184FC701D}|Demochka\\Demochka.csproj|solutionrelative:demochka\\models\\history.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3954FE6C-262B-D963-4C91-A29184FC701D}|Demochka\\Demochka.csproj|C:\\Users\\HP\\source\\repos\\Demochka\\demochka\\addorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3954FE6C-262B-D963-4C91-A29184FC701D}|Demochka\\Demochka.csproj|solutionrelative:demochka\\addorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3954FE6C-262B-D963-4C91-A29184FC701D}|Demochka\\Demochka.csproj|c:\\users\\hp\\source\\repos\\demochka\\demochka\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3954FE6C-262B-D963-4C91-A29184FC701D}|Demochka\\Demochka.csproj|solutionrelative:demochka\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3954FE6C-262B-D963-4C91-A29184FC701D}|Demochka\\Demochka.csproj|C:\\Users\\HP\\source\\repos\\Demochka\\demochka\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3954FE6C-262B-D963-4C91-A29184FC701D}|Demochka\\Demochka.csproj|solutionrelative:demochka\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47B58838-564F-4D08-B585-B9E09708BEB9}|Demochka\\Demochka.csproj|C:\\Users\\HP\\source\\repos\\Demochka\\demochka\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{47B58838-564F-4D08-B585-B9E09708BEB9}|Demochka\\Demochka.csproj|solutionrelative:demochka\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47B58838-564F-4D08-B585-B9E09708BEB9}|Demochka\\Demochka.csproj|C:\\Users\\HP\\source\\repos\\Demochka\\demochka\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{47B58838-564F-4D08-B585-B9E09708BEB9}|Demochka\\Demochka.csproj|solutionrelative:demochka\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\source\\repos\\Demochka\\Demochka\\Demo26Context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Demochka\\Demo26Context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UserControlOrder.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\Demochka\\Demochka\\UserControlOrder.cs",
+              "RelativeDocumentMoniker": "Demochka\\UserControlOrder.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\Demochka\\Demochka\\UserControlOrder.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "Demochka\\UserControlOrder.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T20:04:33.657Z",
+              "IsPinned": true,
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\Demochka\\Demochka\\MainForm.cs",
+              "RelativeDocumentMoniker": "Demochka\\MainForm.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\Demochka\\Demochka\\MainForm.cs",
+              "RelativeToolTip": "Demochka\\MainForm.cs",
+              "ViewState": "AgIAAGQAAAAAAAAAAIAwwHEAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T09:46:01.128Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UserControlTovar.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\Demochka\\Demochka\\UserControlTovar.cs",
+              "RelativeDocumentMoniker": "Demochka\\UserControlTovar.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\Demochka\\Demochka\\UserControlTovar.cs",
+              "RelativeToolTip": "Demochka\\UserControlTovar.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAMwA4AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T11:41:29.675Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UserControlTovar.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\Demochka\\Demochka\\UserControlTovar.cs",
+              "RelativeDocumentMoniker": "Demochka\\UserControlTovar.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\Demochka\\Demochka\\UserControlTovar.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "Demochka\\UserControlTovar.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T11:39:20.797Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\Demochka\\Demochka\\MainForm.cs",
+              "RelativeDocumentMoniker": "Demochka\\MainForm.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\Demochka\\Demochka\\MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "Demochka\\MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T09:31:21.664Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UserControlOrder.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\Demochka\\Demochka\\UserControlOrder.cs",
+              "RelativeDocumentMoniker": "Demochka\\UserControlOrder.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\Demochka\\Demochka\\UserControlOrder.cs",
+              "RelativeToolTip": "Demochka\\UserControlOrder.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAgwBYAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T20:10:24.65Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Tovar.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\Demochka\\Demochka\\Tovar.cs",
+              "RelativeDocumentMoniker": "Demochka\\Tovar.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\Demochka\\Demochka\\Tovar.cs",
+              "RelativeToolTip": "Demochka\\Tovar.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAewCQAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T11:47:06.49Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Tovar.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\Demochka\\Demochka\\Tovar.cs",
+              "RelativeDocumentMoniker": "Demochka\\Tovar.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\Demochka\\Demochka\\Tovar.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "Demochka\\Tovar.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T11:33:04.852Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AddORder.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\Demochka\\Demochka\\AddORder.cs",
+              "RelativeDocumentMoniker": "Demochka\\AddORder.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\Demochka\\Demochka\\AddORder.cs",
+              "RelativeToolTip": "Demochka\\AddORder.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAAwDcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T09:27:48.486Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UserControlHistory.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\Demochka\\Demochka\\UserControlHistory.cs",
+              "RelativeDocumentMoniker": "Demochka\\UserControlHistory.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\Demochka\\Demochka\\UserControlHistory.cs",
+              "RelativeToolTip": "Demochka\\UserControlHistory.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAIA5wA4AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T11:53:17.975Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Form1.resx",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\Demochka\\Demochka\\Form1.resx",
+              "RelativeDocumentMoniker": "Demochka\\Form1.resx",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\Demochka\\Demochka\\Form1.resx",
+              "RelativeToolTip": "Demochka\\Form1.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-02-11T09:55:43.024Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "UserControlHistory.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\Demochka\\Demochka\\UserControlHistory.cs",
+              "RelativeDocumentMoniker": "Demochka\\UserControlHistory.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\Demochka\\Demochka\\UserControlHistory.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "Demochka\\UserControlHistory.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T11:50:34.434Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "FormHistory.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\Demochka\\Demochka\\FormHistory.cs",
+              "RelativeDocumentMoniker": "Demochka\\FormHistory.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\Demochka\\Demochka\\FormHistory.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "Demochka\\FormHistory.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T11:49:19.225Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "UserControlHistory.resx",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\Demochka\\Demochka\\UserControlHistory.resx",
+              "RelativeDocumentMoniker": "Demochka\\UserControlHistory.resx",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\Demochka\\Demochka\\UserControlHistory.resx",
+              "RelativeToolTip": "Demochka\\UserControlHistory.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-02-11T09:35:15.451Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "UserControlOrder.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\Demochka\\Demochka\\UserControlOrder.Designer.cs",
+              "RelativeDocumentMoniker": "Demochka\\UserControlOrder.Designer.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\Demochka\\Demochka\\UserControlOrder.Designer.cs",
+              "RelativeToolTip": "Demochka\\UserControlOrder.Designer.cs",
+              "ViewState": "AgIAAIIAAAAAAAAAAADwv5IAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T20:57:46.881Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "FormHistory.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\Demochka\\Demochka\\FormHistory.cs",
+              "RelativeDocumentMoniker": "Demochka\\FormHistory.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\Demochka\\Demochka\\FormHistory.cs",
+              "RelativeToolTip": "Demochka\\FormHistory.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAcwCoAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T20:08:11.95Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "FormHistory.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\Demochka\\Demochka\\FormHistory.Designer.cs",
+              "RelativeDocumentMoniker": "Demochka\\FormHistory.Designer.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\Demochka\\Demochka\\FormHistory.Designer.cs",
+              "RelativeToolTip": "Demochka\\FormHistory.Designer.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAswDEAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T20:08:20.928Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "MainForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\Demochka\\Demochka\\MainForm.Designer.cs",
+              "RelativeDocumentMoniker": "Demochka\\MainForm.Designer.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\Demochka\\Demochka\\MainForm.Designer.cs",
+              "RelativeToolTip": "Demochka\\MainForm.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T20:51:06.676Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "FormHistory.resx",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\Demochka\\Demochka\\FormHistory.resx",
+              "RelativeDocumentMoniker": "Demochka\\FormHistory.resx",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\Demochka\\Demochka\\FormHistory.resx",
+              "RelativeToolTip": "Demochka\\FormHistory.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-02-09T20:03:09.927Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\Demochka\\Demochka\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "Demochka\\Models\\Order.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\Demochka\\Demochka\\Models\\Order.cs",
+              "RelativeToolTip": "Demochka\\Models\\Order.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAEwBEAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T11:03:49.196Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "History.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\Demochka\\Demochka\\Models\\History.cs",
+              "RelativeDocumentMoniker": "Demochka\\Models\\History.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\Demochka\\Demochka\\Models\\History.cs",
+              "RelativeToolTip": "Demochka\\Models\\History.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T19:44:01.86Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\Demochka\\Demochka\\Form1.cs",
+              "RelativeDocumentMoniker": "Demochka\\Form1.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\Demochka\\Demochka\\Form1.cs [Design]",
+              "RelativeToolTip": "Demochka\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T10:20:10.846Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "AddORder.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\Demochka\\Demochka\\AddORder.cs",
+              "RelativeDocumentMoniker": "Demochka\\AddORder.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\Demochka\\Demochka\\AddORder.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "Demochka\\AddORder.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T09:38:32.929Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\Demochka\\Demochka\\Form1.cs",
+              "RelativeDocumentMoniker": "Demochka\\Form1.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\Demochka\\Demochka\\Form1.cs",
+              "RelativeToolTip": "Demochka\\Form1.cs",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAjwCEAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T18:46:42.538Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\Demochka\\Demochka\\Form1.cs",
+              "RelativeDocumentMoniker": "Demochka\\Form1.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\Demochka\\Demochka\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "Demochka\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T18:20:49.481Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\Demochka\\Demochka\\MainForm.cs",
+              "RelativeDocumentMoniker": "Demochka\\MainForm.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\Demochka\\Demochka\\MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "Demochka\\MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T19:02:43.956Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Demo26Context.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\Demochka\\Demochka\\Demo26Context.cs",
+              "RelativeDocumentMoniker": "Demochka\\Demo26Context.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\Demochka\\Demochka\\Demo26Context.cs",
+              "RelativeToolTip": "Demochka\\Demo26Context.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T18:43:05.708Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
